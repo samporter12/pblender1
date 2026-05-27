@@ -1,0 +1,450 @@
+[
+  {
+    "name": "template_wall__4_4_lev1",
+    "x": -16.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__3_4_lev1",
+    "x": -12.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__2_4_lev1",
+    "x": -8.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__1_4_lev1",
+    "x": -4.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_0_4_lev1",
+    "x": 0.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_1_4_lev1",
+    "x": 4.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_2_4_lev1",
+    "x": 8.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_3_4_lev1",
+    "x": 12.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_4_4_lev1",
+    "x": 16.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__4__4_lev1",
+    "x": -16.0,
+    "y": 0.0,
+    "z": 16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__3__4_lev1",
+    "x": -12.0,
+    "y": 0.0,
+    "z": 16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__2__4_lev1",
+    "x": -8.0,
+    "y": 0.0,
+    "z": 16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_2__4_lev1",
+    "x": 8.0,
+    "y": 0.0,
+    "z": 16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_3__4_lev1",
+    "x": 12.0,
+    "y": 0.0,
+    "z": 16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_4__4_lev1",
+    "x": 16.0,
+    "y": 0.0,
+    "z": 16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__4__2_lev1",
+    "x": -16.0,
+    "y": 0.0,
+    "z": 8.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_4__2_lev1",
+    "x": 16.0,
+    "y": 0.0,
+    "z": 8.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__4__1_lev1",
+    "x": -16.0,
+    "y": 0.0,
+    "z": 4.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_4__1_lev1",
+    "x": 16.0,
+    "y": 0.0,
+    "z": 4.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__4_0_lev1",
+    "x": -16.0,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_4_0_lev1",
+    "x": 16.0,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__4_1_lev1",
+    "x": -16.0,
+    "y": 0.0,
+    "z": -4.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_4_1_lev1",
+    "x": 16.0,
+    "y": 0.0,
+    "z": -4.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__4_2_lev1",
+    "x": -16.0,
+    "y": 0.0,
+    "z": -8.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_4_2_lev1",
+    "x": 16.0,
+    "y": 0.0,
+    "z": -8.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_corner__4_4_lev1",
+    "x": -16.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_corner_4_4_lev1",
+    "x": 16.0,
+    "y": 0.0,
+    "z": -16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_corner__4__4_lev1",
+    "x": -16.0,
+    "y": 0.0,
+    "z": 16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_corner_4__4_lev1",
+    "x": 16.0,
+    "y": 0.0,
+    "z": 16.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__3_0_lev1",
+    "x": -11.219667,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__2_0_lev1",
+    "x": -7.479778,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall__1_0_lev1",
+    "x": -3.739889,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_1_0_lev1",
+    "x": 3.739889,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_2_0_lev1",
+    "x": 7.479778,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_3_0_lev1",
+    "x": 11.219667,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_0_1_lev1",
+    "x": 0.0,
+    "y": 0.0,
+    "z": -3.739889,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_0_2_lev1",
+    "x": 0.0,
+    "y": 0.0,
+    "z": -7.479778,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_0__2_lev1",
+    "x": 0.0,
+    "y": 0.0,
+    "z": 7.479778,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_0__1_lev1",
+    "x": 0.0,
+    "y": 0.0,
+    "z": 3.739889,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_half__2_2_lev1",
+    "x": -7.479778,
+    "y": 0.0,
+    "z": -7.479778,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_half_2_2_lev1",
+    "x": 7.479778,
+    "y": 0.0,
+    "z": -7.479778,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_half__2__2_lev1",
+    "x": -7.479778,
+    "y": 0.0,
+    "z": 7.479778,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_half_2__2_lev1",
+    "x": 7.479778,
+    "y": 0.0,
+    "z": 7.479778,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_top__3_3_lev1",
+    "x": -11.219667,
+    "y": 0.0,
+    "z": -11.219667,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_top_3_3_lev1",
+    "x": 11.219667,
+    "y": 0.0,
+    "z": -11.219667,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_top__3__3_lev1",
+    "x": -11.219667,
+    "y": 0.0,
+    "z": 11.219667,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_wall_top_3__3_lev1",
+    "x": 11.219667,
+    "y": 0.0,
+    "z": 11.219667,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_detail_0_2_lev1",
+    "x": 0.0,
+    "y": 0.0,
+    "z": -8.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_detail_0__2_lev1",
+    "x": 0.0,
+    "y": 0.0,
+    "z": 8.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_detail__2_0_lev1",
+    "x": -7.479778,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "template_detail_2_0_lev1",
+    "x": 7.479778,
+    "y": 0.0,
+    "z": -0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "coin_1_lev1",
+    "x": 0.0,
+    "y": 1.5,
+    "z": -4.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "coin_2_lev1",
+    "x": 8.0,
+    "y": 1.5,
+    "z": 0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "coin_3_lev1",
+    "x": -4.0,
+    "y": 1.5,
+    "z": -12.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "coin_4_lev1",
+    "x": -8.0,
+    "y": 1.5,
+    "z": 0.0,
+    "level": 1,
+    "role": "default"
+  },
+  {
+    "name": "coin_5_lev1",
+    "x": 12.0,
+    "y": 1.5,
+    "z": 8.0,
+    "level": 1,
+    "role": "default"
+  }
+]

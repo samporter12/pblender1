@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@500;600;700&display=swap');
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background: radial-gradient(circle at center, #0a0f1d 0%, #03050a 100%);
+    font-family: 'Rajdhani', sans-serif;
+    color: #e2f1ff;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Rejilla cibernética de fondo */
+.login-container::before {
+    content: '';
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background-image: 
+        linear-gradient(rgba(0, 255, 247, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 247, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    transform: perspective(500px) rotateX(60deg);
+    top: -50%;
+    left: -50%;
+    animation: grid-scroll 24s linear infinite;
+    z-index: 1;
+    opacity: 0.8;
+}
+
+@keyframes grid-scroll {
+    0% { transform: perspective(500px) rotateX(60deg) translateY(0); }
+    100% { transform: perspective(500px) rotateX(60deg) translateY(40px); }
+}
+
+.login-box {
+    background: rgba(8, 15, 28, 0.65);
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 255, 247, 0.25);
+    box-shadow: 
+        0 0 30px rgba(0, 255, 247, 0.15),
+        inset 0 0 20px rgba(0, 255, 247, 0.05);
+    backdrop-filter: blur(16px);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    z-index: 2;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efecto de barra brillante superior en el panel */
+.login-box::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #00fff7, #a020f0, #00fff7);
+    background-size: 200% 100%;
+    animation: neon-flow 4s linear infinite;
+}
+
+@keyframes neon-flow {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+.login-box h2 {
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+    font-weight: 800;
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #00fff7;
+    text-shadow: 
+        0 0 10px rgba(0, 255, 247, 0.6),
+        0 0 20px rgba(0, 255, 247, 0.2);
+}
+
+.input-group {
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #8ab4f8;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid rgba(0, 255, 247, 0.2);
+    border-radius: 8px;
+    background: rgba(0, 255, 247, 0.03);
+    color: #fff;
+    font-size: 1.05rem;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    outline: none;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-sizing: border-box;
+}
+
+.input-group input:focus {
+    background: rgba(0, 255, 247, 0.08);
+    border-color: #a020f0;
+    box-shadow: 
+        0 0 15px rgba(160, 32, 240, 0.35),
+        inset 0 0 5px rgba(0, 255, 247, 0.1);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, rgba(0, 255, 247, 0.2) 0%, rgba(160, 32, 240, 0.2) 100%);
+    border: 1px solid rgba(0, 255, 247, 0.5);
+    border-radius: 8px;
+    color: #00fff7;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    margin-top: 15px;
+    box-shadow: 0 0 10px rgba(0, 255, 247, 0.1);
+    backdrop-filter: blur(4px);
+}
+
+.submit-btn:hover:not(:disabled) {
+    background: linear-gradient(135deg, #00fff7 0%, #a020f0 100%);
+    color: #000;
+    border-color: transparent;
+    box-shadow: 
+        0 0 20px rgba(0, 255, 247, 0.6),
+        0 0 40px rgba(160, 32, 240, 0.3);
+    transform: translateY(-2px);
+}
+
+.submit-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.guest-btn {
+    border-color: rgba(255, 255, 255, 0.3) !important;
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+    box-shadow: none !important;
+}
+
+.guest-btn:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.25) !important;
+    color: #fff !important;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2) !important;
+}
+
+.submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    border-color: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.3);
+    transform: none;
+    box-shadow: none;
+}
+
+.error-message {
+    color: #ff5555;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 5px rgba(255, 85, 85, 0.3);
+}
+
+.toggle-text {
+    margin-top: 25px;
+    font-size: 1rem;
+    color: #8ea4c0;
+    font-weight: 600;
+}
+
+.toggle-text span {
+    color: #00fff7;
+    cursor: pointer;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px dashed #00fff7;
+    transition: all 0.3s ease;
+    margin-left: 5px;
+}
+
+.toggle-text span:hover {
+    color: #a020f0;
+    border-color: #a020f0;
+    text-shadow: 0 0 8px rgba(160, 32, 240, 0.5);
+}

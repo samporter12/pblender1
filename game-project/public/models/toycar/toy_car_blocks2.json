@@ -1,0 +1,721 @@
+[
+  {
+    "name": "tower_square_base__5_5_lev2",
+    "x": -20,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "tower_square__5_5_lev2",
+    "x": -20,
+    "y": 4,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_top__5_5_lev2",
+    "x": -20,
+    "y": 8,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_roof__5_5_lev2",
+    "x": -20,
+    "y": 12,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "flag__5_5_lev2",
+    "x": -20,
+    "y": 16,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_base_5_5_lev2",
+    "x": 20,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_5_5_lev2",
+    "x": 20,
+    "y": 4,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_top_5_5_lev2",
+    "x": 20,
+    "y": 8,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_roof_5_5_lev2",
+    "x": 20,
+    "y": 12,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "flag_5_5_lev2",
+    "x": 20,
+    "y": 16,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_base_5__5_lev2",
+    "x": 20,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_5__5_lev2",
+    "x": 20,
+    "y": 4,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_top_5__5_lev2",
+    "x": 20,
+    "y": 8,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_roof_5__5_lev2",
+    "x": 20,
+    "y": 12,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "flag_5__5_lev2",
+    "x": 20,
+    "y": 16,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_base__5__5_lev2",
+    "x": -20,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "tower_square__5__5_lev2",
+    "x": -20,
+    "y": 4,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_top__5__5_lev2",
+    "x": -20,
+    "y": 8,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "tower_square_roof__5__5_lev2",
+    "x": -20,
+    "y": 12,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "flag__5__5_lev2",
+    "x": -20,
+    "y": 16,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall__4_5_lev2",
+    "x": -16,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "wall__4__5_lev2",
+    "x": -16,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall__3_5_lev2",
+    "x": -12,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "wall__3__5_lev2",
+    "x": -12,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall__2_5_lev2",
+    "x": -8,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "wall__2__5_lev2",
+    "x": -8,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall__1_5_lev2",
+    "x": -4,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "wall__1__5_lev2",
+    "x": -4,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall_0_5_lev2",
+    "x": 0,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "wall_0__5_lev2",
+    "x": 0,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall_1_5_lev2",
+    "x": 4,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "wall_1__5_lev2",
+    "x": 4,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall_2_5_lev2",
+    "x": 8,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "wall_2__5_lev2",
+    "x": 8,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall_3_5_lev2",
+    "x": 12,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "wall_3__5_lev2",
+    "x": 12,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall_4_5_lev2",
+    "x": 16,
+    "y": 0,
+    "z": -20,
+    "level": 2
+  },
+  {
+    "name": "wall_4__5_lev2",
+    "x": 16,
+    "y": 0,
+    "z": 20,
+    "level": 2
+  },
+  {
+    "name": "wall__5__4_lev2",
+    "x": -20,
+    "y": 0,
+    "z": 16,
+    "level": 2
+  },
+  {
+    "name": "wall_5__4_lev2",
+    "x": 20,
+    "y": 0,
+    "z": 16,
+    "level": 2
+  },
+  {
+    "name": "wall__5__3_lev2",
+    "x": -20,
+    "y": 0,
+    "z": 12,
+    "level": 2
+  },
+  {
+    "name": "wall_5__3_lev2",
+    "x": 20,
+    "y": 0,
+    "z": 12,
+    "level": 2
+  },
+  {
+    "name": "wall__5__2_lev2",
+    "x": -20,
+    "y": 0,
+    "z": 8,
+    "level": 2
+  },
+  {
+    "name": "wall_5__2_lev2",
+    "x": 20,
+    "y": 0,
+    "z": 8,
+    "level": 2
+  },
+  {
+    "name": "wall__5_2_lev2",
+    "x": -20,
+    "y": 0,
+    "z": -8,
+    "level": 2
+  },
+  {
+    "name": "wall_5_2_lev2",
+    "x": 20,
+    "y": 0,
+    "z": -8,
+    "level": 2
+  },
+  {
+    "name": "wall__5_3_lev2",
+    "x": -20,
+    "y": 0,
+    "z": -12,
+    "level": 2
+  },
+  {
+    "name": "wall_5_3_lev2",
+    "x": 20,
+    "y": 0,
+    "z": -12,
+    "level": 2
+  },
+  {
+    "name": "wall__5_4_lev2",
+    "x": -20,
+    "y": 0,
+    "z": -16,
+    "level": 2
+  },
+  {
+    "name": "wall_5_4_lev2",
+    "x": 20,
+    "y": 0,
+    "z": -16,
+    "level": 2
+  },
+  {
+    "name": "gate__5_0_lev2",
+    "x": -20,
+    "y": 0,
+    "z": 0,
+    "level": 2
+  },
+  {
+    "name": "gate_5_0_lev2",
+    "x": 20,
+    "y": 0,
+    "z": 0,
+    "level": 2
+  },
+  {
+    "name": "metal_gate__5_1_lev2",
+    "x": -20,
+    "y": 0,
+    "z": -4,
+    "level": 2
+  },
+  {
+    "name": "metal_gate_5_1_lev2",
+    "x": 20,
+    "y": 0,
+    "z": -4,
+    "level": 2
+  },
+  {
+    "name": "door__5__1_lev2",
+    "x": -20,
+    "y": 0,
+    "z": 4,
+    "level": 2
+  },
+  {
+    "name": "door_5__1_lev2",
+    "x": 20,
+    "y": 0,
+    "z": 4,
+    "level": 2
+  },
+  {
+    "name": "rocks_large__3_3_lev2",
+    "x": -12,
+    "y": 0,
+    "z": -12,
+    "level": 2
+  },
+  {
+    "name": "rocks_large_3_3_lev2",
+    "x": 12,
+    "y": 0,
+    "z": -12,
+    "level": 2
+  },
+  {
+    "name": "rocks_large__3__3_lev2",
+    "x": -12,
+    "y": 0,
+    "z": 12,
+    "level": 2
+  },
+  {
+    "name": "rocks_large_3__3_lev2",
+    "x": 12,
+    "y": 0,
+    "z": 12,
+    "level": 2
+  },
+  {
+    "name": "rocks_large_0_2_lev2",
+    "x": 0,
+    "y": 0,
+    "z": -8,
+    "level": 2
+  },
+  {
+    "name": "rocks_large_0__2_lev2",
+    "x": 0,
+    "y": 0,
+    "z": 8,
+    "level": 2
+  },
+  {
+    "name": "rocks_small__2_1_lev2",
+    "x": -8,
+    "y": 0,
+    "z": -4,
+    "level": 2
+  },
+  {
+    "name": "rocks_small_2_1_lev2",
+    "x": 8,
+    "y": 0,
+    "z": -4,
+    "level": 2
+  },
+  {
+    "name": "rocks_small__1__1_lev2",
+    "x": -4,
+    "y": 0,
+    "z": 4,
+    "level": 2
+  },
+  {
+    "name": "rocks_small_1__3_lev2",
+    "x": 4,
+    "y": 0,
+    "z": 12,
+    "level": 2
+  },
+  {
+    "name": "rocks_small__3_0_lev2",
+    "x": -12,
+    "y": 0,
+    "z": 0,
+    "level": 2
+  },
+  {
+    "name": "rocks_small_3_0_lev2",
+    "x": 12,
+    "y": 0,
+    "z": 0,
+    "level": 2
+  },
+  {
+    "name": "tree_large__4_4_lev2",
+    "x": -16,
+    "y": 0,
+    "z": -16,
+    "level": 2
+  },
+  {
+    "name": "tree_large_4_4_lev2",
+    "x": 16,
+    "y": 0,
+    "z": -16,
+    "level": 2
+  },
+  {
+    "name": "tree_large__4__4_lev2",
+    "x": -16,
+    "y": 0,
+    "z": 16,
+    "level": 2
+  },
+  {
+    "name": "tree_large_4__4_lev2",
+    "x": 16,
+    "y": 0,
+    "z": 16,
+    "level": 2
+  },
+  {
+    "name": "tree_small__2_3_lev2",
+    "x": -8,
+    "y": 0,
+    "z": -12,
+    "level": 2
+  },
+  {
+    "name": "tree_small_2_3_lev2",
+    "x": 8,
+    "y": 0,
+    "z": -12,
+    "level": 2
+  },
+  {
+    "name": "tree_small__2__3_lev2",
+    "x": -8,
+    "y": 0,
+    "z": 12,
+    "level": 2
+  },
+  {
+    "name": "tree_small_2__3_lev2",
+    "x": 8,
+    "y": 0,
+    "z": 12,
+    "level": 2
+  },
+  {
+    "name": "tree_trunk_1_1_lev2",
+    "x": 4,
+    "y": 0,
+    "z": -4,
+    "level": 2
+  },
+  {
+    "name": "tree_trunk__1_2_lev2",
+    "x": -4,
+    "y": 0,
+    "z": -8,
+    "level": 2
+  },
+  {
+    "name": "tree_trunk_2__1_lev2",
+    "x": 8,
+    "y": 0,
+    "z": 4,
+    "level": 2
+  },
+  {
+    "name": "tree_trunk__1__2_lev2",
+    "x": -4,
+    "y": 0,
+    "z": 8,
+    "level": 2
+  },
+  {
+    "name": "stairs_stone__5_0_lev2",
+    "x": -20,
+    "y": 0,
+    "z": 0,
+    "level": 2
+  },
+  {
+    "name": "stairs_stone_5_0_lev2",
+    "x": 20,
+    "y": 0,
+    "z": 0,
+    "level": 2
+  },
+  {
+    "name": "catapult_lev2",
+    "x": -15.7,
+    "y": 0.18,
+    "z": -12.3,
+    "level": 2
+  },
+  {
+    "name": "siege_catapult__4_3_lev2",
+    "x": -16,
+    "y": 0,
+    "z": -12,
+    "level": 2
+  },
+  {
+    "name": "wheel_lev2",
+    "x": -16.64,
+    "y": 0.05,
+    "z": -12.12,
+    "level": 2
+  },
+  {
+    "name": "wheel_1_lev2",
+    "x": -16.05,
+    "y": 0.05,
+    "z": -12.71,
+    "level": 2
+  },
+  {
+    "name": "wheel_2_lev2",
+    "x": -15.88,
+    "y": 0.05,
+    "z": -11.36,
+    "level": 2
+  },
+  {
+    "name": "wheel_3_lev2",
+    "x": -15.29,
+    "y": 0.05,
+    "z": -11.95,
+    "level": 2
+  },
+  {
+    "name": "arrow_lev2",
+    "x": 16.23,
+    "y": 0.42,
+    "z": -11.77,
+    "level": 2
+  },
+  {
+    "name": "siege_ballista_4_3_lev2",
+    "x": 16,
+    "y": 0,
+    "z": -12,
+    "level": 2
+  },
+  {
+    "name": "wheel_001_lev2",
+    "x": 16.62,
+    "y": 0.2,
+    "z": -12.0,
+    "level": 2
+  },
+  {
+    "name": "wheel_1_001_lev2",
+    "x": 16.0,
+    "y": 0.2,
+    "z": -11.38,
+    "level": 2
+  },
+  {
+    "name": "boundary_n_lev2",
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "level": 2
+  },
+  {
+    "name": "boundary_s_lev2",
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "level": 2
+  },
+  {
+    "name": "boundary_e_lev2",
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "level": 2
+  },
+  {
+    "name": "boundary_w_lev2",
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "level": 2
+  },
+  {
+    "name": "plane_lev2",
+    "x": 0,
+    "y": 5.03,
+    "z": 0,
+    "level": 2
+  },
+  {
+    "name": "coin_1_lev2",
+    "x": -12.0,
+    "y": 1.5,
+    "z": 16.0,
+    "level": 2,
+    "role": "default"
+  },
+  {
+    "name": "coin_2_lev2",
+    "x": -4.0,
+    "y": 1.5,
+    "z": -16.0,
+    "level": 2,
+    "role": "default"
+  },
+  {
+    "name": "coin_3_lev2",
+    "x": -12.0,
+    "y": 1.5,
+    "z": 4.0,
+    "level": 2,
+    "role": "default"
+  },
+  {
+    "name": "coin_4_lev2",
+    "x": 8.0,
+    "y": 1.5,
+    "z": 16.0,
+    "level": 2,
+    "role": "default"
+  },
+  {
+    "name": "coin_5_lev2",
+    "x": 4.0,
+    "y": 1.5,
+    "z": -12.0,
+    "level": 2,
+    "role": "default"
+  }
+]
